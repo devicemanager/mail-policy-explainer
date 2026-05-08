@@ -1,0 +1,24 @@
+{
+  "name": "mail-policy-explainer",
+  "version": "1.0.0",
+  "description": "A CLI tool to fetch and analyze a domain's mail-related DNS records (MX, SPF, DKIM, DMARC, DANE, MTA-STS, BIMI, TLSRPT)",
+  "main": "dist/index.js",
+  "bin": {
+    "mail-policy-explainer": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "dev": "ts-node src/cli.ts"
+  },
+  "keywords": ["email", "dns", "spf", "dkim", "dmarc", "mta-sts", "dane", "bimi"],
+  "license": "AGPL-3.0",
+  "dependencies": {
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.0"
+  }
+}
